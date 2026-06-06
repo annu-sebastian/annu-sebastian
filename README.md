@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Annu Sebastian 👋
 
-<!--
-**annu-sebastian/annu-sebastian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Bachelor of Computer Applications (BCA) student specializing in Artificial Intelligence, Cloud Computing, and DevOps. I am passionate about software development, data modeling, and AI-driven technologies.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Pursuing BCA in Artificial Intelligence, Cloud Computing, and DevOps.
+- 💻 Interested in coding, data analysis, cloud deployment, and building web dashboards.
+- 🛠️ Completed an internship project involving NLP models and Streamlit dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack & Skills
+- *Core Areas:* Artificial Intelligence, Cloud Computing, DevOps
+- *Languages:* C, Python, SQL
+- *Frameworks & Libraries:* Streamlit, Pandas
+- *Tools & Platforms:* GitHub, MS Excel
+
+## 📈 My GitHub Projects
+Check out my latest project:
+- 📊 **[Excel Data Cleaning & Validation](https://github.com/annu-sebastian/Excel-Data-Cleaning-IBM):** A Python-based automation project to clean customer datasets.
